@@ -1,0 +1,2 @@
+Fine-tuned from tiny-voca (https://huggingface.co/n4ze3m/tiny-voca, Apache-2.0) on synthetic speech from Microsoft's Emma voice.
+Not affiliated with Microsoft.
