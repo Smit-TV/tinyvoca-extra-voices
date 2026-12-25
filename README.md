@@ -5,6 +5,7 @@ Voices for [Tiny Voca Fast for Android](https://github.com/Smit-TV/TinyVocaAndro
 * `en-emma`: Emma, English
 * `ru-emma`: Emma, Russian
 * `en-phoebe`: Phoebe, English
+* `ru-phoebe`: Phoebe, Russian
 * `en-phoebe-hd6` to `en-phoebe-hd1`: Phoebe HD, English. Number 6 is the newest and fastest.
 
 `samples/` has a short recording of each, which the app plays as a preview.
